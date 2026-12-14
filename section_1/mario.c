@@ -11,7 +11,8 @@ int main(void)
     do
     {
         height = get_int("Height: "); /* code */
-    } while (height < 1);
+    } 
+    while (height < 1);
     
 
     // Print pyramid of that height
